@@ -1,0 +1,52 @@
+body {
+    background: #f3f3f3;
+    text-align: center;
+    font-family: Arial;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+table {
+    margin: 30px auto;
+    width: 70%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #2c3e50;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.btn {
+    padding: 6px 15px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+
+.btn.tambah { background: #27ae60; }
+.btn.edit { background: #2980b9; }
+.btn.hapus { background: #c0392b; }
+
+form {
+    width: 350px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+}
